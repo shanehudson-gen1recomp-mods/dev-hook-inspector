@@ -2,8 +2,6 @@
 
 Installable releases of the **Dev Hook Inspector** mod for [gen1recomp](https://github.com/bryanthaboi/gen1recomp).
 
-Developer tool: a HOOKS entry on the START menu lists every installed mod's public exports and events.
-
 **What it does**: once installed, the START menu gains a HOOKS entry
 listing every installed mod's public surface: the exports other mods
 can call through `mod.find(id)` and the events they broadcast, each
