@@ -26,4 +26,4 @@ Source code and issues live in the [mods monorepo](https://github.com/shanehudso
 - [Double Battles](https://github.com/shanehudson-gen1recomp-mods/double_battles) (`double_battles`): Wild and trainer double battles: 1v2, 2v2 and trainer pairs, in classic, wide and 3D.
 - [Free Fly](https://github.com/shanehudson-gen1recomp-mods/free_fly) (`free_fly`): A party member that knows FLY can take off and free-roam over the overworld, then land anywhere walkable.
 - [Wild Skies](https://github.com/shanehudson-gen1recomp-mods/wild_skies) (`wild_skies`): Ambient flying Pokémon from the local encounter table roam the sky in loose flocks, resting on streets and rooftops.
-- **Dev Hook Inspector** (`dev-hook-inspector`, this repo): Developer tool: a HOOKS entry on the START menu lists every installed mod's public exports and events.
+- **Dev Hook Inspector** (`dev-hook-inspector`, this repo): Developer tool: a HOOKS entry on the START menu lists every installed mod's public exports, engine-hook wraps and events.
